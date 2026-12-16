@@ -79,7 +79,7 @@ The ransomware experiment demonstrates how files can be encrypted using the Fern
 
 **File Recovery**
 
-![Decryption execution](images/ransomware-decryption.png)
+![Decryption execution](images/ransomware-descryption.png)
 
 ![Restored test file](images/ransomware-descryption1.png)
 
