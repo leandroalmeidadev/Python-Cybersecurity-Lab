@@ -46,7 +46,6 @@ Python-Malware-Simulation-Lab/
 │
 ├── README.md
 ├── requirements.txt
-└── .gitignore
 ```
 
 ---
