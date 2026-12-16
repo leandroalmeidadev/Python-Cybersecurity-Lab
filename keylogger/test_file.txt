@@ -1,0 +1,8 @@
+lean
+senha123
+passwd
+password
+Hello, World!
+ola
+123454
+123456

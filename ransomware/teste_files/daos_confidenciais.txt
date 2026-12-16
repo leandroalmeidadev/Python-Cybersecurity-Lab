@@ -1,0 +1,4 @@
+nome: aaa
+email: aaa
+rede social: aaa
+senha: 1234@
