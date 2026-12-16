@@ -36,6 +36,9 @@ Python-Malware-Simulation-Lab/
 │   └── teste_files/
 │
 ├── keylogger/
+│   ├── keylogger_email.pyw
+│   ├── keylogger.pyw
+│   |── test_files/
 │
 ├── defense/
 │   ├── prevention.md
