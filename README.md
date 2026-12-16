@@ -1,9 +1,8 @@
+# Python Cybersecurity Lab
 
-# Python Malware Simulation Lab
+**Educational Malware Simulation with Python: Ransomware and Keylogger Analysis**
 
-A Python-based cybersecurity lab developed for educational purposes, demonstrating two malware-related concepts: ransomware behavior and keylogging.
-
-The project explores how malicious software can affect data confidentiality and availability, while also documenting basic prevention and detection strategies.
+Ransomware Simulation · Keylogger Simulation · Encryption · Decryption · Malware Detection · Security Prevention
 
 > **Disclaimer:** This project is intended strictly for educational purposes and controlled testing. All experiments were performed using test files in a controlled environment. Do not use these scripts on devices or data without explicit authorization.
 
@@ -124,6 +123,13 @@ The experiments demonstrate risks associated with malicious software:
 - [Malware Detection](defense/detection.md)
 
 ---
+
+## Author
+
+**Leandro Almeida**
+
+- GitHub: [@leandroalmeidadev](https://github.com/leandroalmeidadev)
+- LinkedIn: [Leandro Almeida](https://www.linkedin.com/in/leandroalmeidajr/)
 
 ## Disclaimer
 
